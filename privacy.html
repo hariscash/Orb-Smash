@@ -1,20 +1,77 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Privacy Policy</title><link rel="stylesheet" href="style.css"></head><body><div class="wrap">
-<h1>Privacy Policy</h1><p class="muted">Last updated: <span id="date"></span></p>
-<p>This privacy policy applies to the Android apps (<b class="apps">our apps</b>) made by <b class="dev">the developer</b> ("we"). Our apps are free games.</p>
-<h2>Information we collect</h2>
-<p>We do not ask for your name, email, phone number or any account. Your game progress (levels, coins, settings) is saved only on your device.</p>
-<h2>Advertising (Google AdMob)</h2>
-<p>Our apps show ads from Google AdMob. Google may collect and use information such as your device's advertising ID, IP address, approximate location, device information and how you interact with ads, to show ads, measure them and prevent fraud. Learn more: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. You can reset or delete your advertising ID or opt out of personalised ads in your Android settings (Settings &gt; Google &gt; Ads / Privacy &gt; Ads). Users in the EEA, UK and Switzerland are asked for consent before personalised ads are shown.</p>
-<h2>Third-party services</h2><ul><li><a href="https://policies.google.com/privacy">Google Play Services</a></li><li><a href="https://support.google.com/admob/answer/6128543">Google AdMob</a></li></ul>
-<h2>Children</h2><p>Our apps are not directed at children under 13, and we do not knowingly collect personal information from children.</p>
-<h2>Data deletion</h2><p>All game data is stored on your device. Uninstalling the app deletes it. For any question, email us and we will reply.</p>
-<h2>Changes</h2><p>We may update this policy. Changes are posted on this page.</p>
-<h2>Contact</h2><p>Email: <a class="mail" href="#">email</a></p>
-<p><a href="index.html">Back</a></p></div>
-<script>
-document.getElementById('date').textContent=new Date(document.lastModified).toISOString().slice(0,10);
-fetch('site.json').then(r=>r.json()).then(s=>{document.querySelectorAll('.dev').forEach(e=>e.textContent=s.developerName);
-document.querySelectorAll('.apps').forEach(e=>e.textContent=s.apps.map(a=>a.name).join(', '));
-document.querySelectorAll('.mail').forEach(e=>{e.textContent=s.email;e.href='mailto:'+s.email})});
-</script></body></html>
+# Privacy Policy for Orb Smash
+
+**Last updated:** 23 December 2026
+
+Orb Smash (package name `com.harisrafiq.orbsmash`) is a mobile game developed by Haris Rafiq ("we", "us"). This policy explains what information the game collects, why, and the choices you have.
+
+## 1. Information we collect
+
+**If you play as a guest**
+Your progress, settings, gems, coins and items are stored on your device. You do not need to give us your name or email address. Advertising data is still processed as described in section 3.
+
+**If you sign in with Google**
+- Your Google account name, email address, profile picture and a unique user ID
+- The nickname and country you choose
+- Game data: levels completed, stars, scores, gems, coins, items and streaks
+
+We do not receive your Google password.
+
+## 2. How we use information
+
+- To sign you in and save your progress across devices
+- To show the leaderboard
+- To run game features, events and rewards
+- To show ads, which help keep the game free
+- To fix problems, prevent cheating and keep the game secure
+
+## 3. Advertising
+
+We use Google AdMob to show banner, interstitial and rewarded ads. AdMob may collect or receive information such as your device's advertising ID, IP address (which can indicate approximate location), device and app information, and how you interact with ads. This information may be used to deliver, measure and, where allowed, personalise ads.
+
+Where the law requires it, we ask for your consent before personalised ads are shown. You can also reset or delete your advertising ID in your device settings.
+
+More information: [How Google uses data from apps that use its services](https://policies.google.com/technologies/partner-sites).
+
+## 4. What other players can see
+
+If you are signed in, the leaderboard shows your nickname, profile picture, country flag, level, stars and score. **Your email address is never shown.** Please do not use your real name as a nickname if you do not want it to be public.
+
+## 5. Sharing of information
+
+We do not sell your personal information. Information is processed by these service providers:
+
+- Google Firebase (sign-in and database): [Firebase privacy information](https://firebase.google.com/support/privacy)
+- Google AdMob (advertising): [Google Privacy Policy](https://policies.google.com/privacy)
+
+We may also disclose information if the law requires it. These providers may process data on servers outside your country.
+
+## 6. Data retention and security
+
+We keep account data while your account exists. Data is encrypted in transit, and access to the database is restricted by security rules. No method of storage or transmission is completely secure.
+
+## 7. Deleting your account and data
+
+**In the app:** open **Settings**, then choose **Delete account and data**.
+
+**By email:** if you no longer have the app, write to **harisshort@gmail.com** with the subject "Delete my Orb Smash account", from the email address you used to sign in.
+
+This removes your account, leaderboard entry and cloud game data. We complete email requests within 30 days. Data held by Google for advertising or security purposes is handled under Google's own policies.
+
+Guest data stays on your device and is removed when you clear the app's storage or uninstall the app.
+
+## 8. Children
+
+Orb Smash is not directed to children under 13, and we do not knowingly collect personal information from them. If you believe a child has given us personal information, contact us and we will delete it.
+
+## 9. Your rights
+
+Depending on where you live, you may have the right to access, correct or delete your information, or to withdraw consent. Contact us to make a request.
+
+## 10. Changes to this policy
+
+We may update this policy. The new version will be posted on this page with a new "Last updated" date.
+
+## 11. Contact
+
+Haris Rafiq
+Email: harisshort@gmail.com
